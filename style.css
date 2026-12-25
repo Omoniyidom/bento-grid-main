@@ -199,6 +199,11 @@ span{
   border-radius: 10px;
   margin: 20px;
 }
+
+.card-78{
+  display: grid;
+  grid-template-rows: 2(1fr);
+}
   .card-1{
     display: flex;
     flex-direction: column;
