@@ -1,63 +1,63 @@
-*{
+* {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   font-family: "DM Sans", sans-serif;
 }
 
-body{
+body {
   background-color: hsl(0, 0%, 100%);
   padding: 20px;
 }
 
-p{
+p {
   font-size: 18px;
   font-weight: 600;
 }
 
-h2{
+h2 {
   font-size: 2.2rem;
   font-weight: 500;
   line-height: 40px;
 }
 
-h3{
-  font-size: 1.5rem;
-}
 
-span{
+span {
   font-size: 14px;
 }
 
-.strong-1{
+.strong-1 {
   color: hsl(39, 100%, 71%);
 }
 
-.strong-2{
+.strong-2 {
   color: hsl(256, 67%, 59%);
 }
 
 /* mobile screen */
-@media  (max-width: 640px){
-
-  .container{
+@media (max-width: 640px) {
+  .container {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    width: 485px;
-    
+    /* width: 485px; */
   }
 
-  .container-1{
+
+  h3 {
+  font-size: 1.5rem;
+}
+
+  .container-1 {
     display: none;
   }
 
-  .box{
-  border-radius: 10px;
-  width: 80%;
-}
-  
-  .box-1{
+  .box {
+    border-radius: 10px;
+    width: 80%;
+  }
+
+  .box-1 {
     display: grid;
     text-align: center;
     color: #fff;
@@ -65,17 +65,17 @@ span{
     background-color: hsl(256, 67%, 59%);
     gap: 10px;
     justify-items: center;
-}
+  }
 
-  .box-1 h2{
+  .box-1 h2 {
     width: 220px;
   }
-  
-.star-image{
-  width: 100px;
-}
-  
-  .box-2{
+
+  .star-image {
+    width: 100px;
+  }
+
+  .box-2 {
     display: flex;
     flex-direction: column;
     padding: 20px;
@@ -85,15 +85,14 @@ span{
     box-shadow: 1px 0 5px hwb(0 73% 25%);
   }
 
-  .user-info-img{
+  .user-info-img {
     width: 250px;
   }
 
-  .box-2 .p{
-    
+  .box-2 .p {
   }
 
-  .box-3{
+  .box-3 {
     display: grid;
     padding-top: 20px;
     padding-left: 20px;
@@ -102,30 +101,29 @@ span{
     background-color: hsl(39, 100%, 71%);
   }
 
-  .calendar-img{
+  .calendar-img {
     width: 180px;
   }
 
-  .box-4{
+  .box-4 {
     display: grid;
     padding: 20px;
     gap: 15px;
     background-color: hsl(254, 88%, 90%);
     justify-items: center;
     text-align: center;
-    
   }
-  
-  .calendar1-img{
+
+  .calendar1-img {
     width: 280px;
     display: block;
   }
 
-  .box-4 span{
+  .box-4 span {
     width: 230px;
   }
 
-  .box-5{
+  .box-5 {
     display: grid;
     padding: 20px;
     gap: 15px;
@@ -133,19 +131,18 @@ span{
     justify-items: center;
     align-items: center;
     text-align: center;
-    
   }
-  
-  .growth-info-img{
+
+  .growth-info-img {
     width: 200px;
   }
 
-  .box-5 h3{
+  .box-5 h3 {
     color: #fff;
     width: 180px;
   }
 
-  .box-6{
+  .box-6 {
     display: grid;
     padding: 20px;
     gap: 15px;
@@ -153,58 +150,87 @@ span{
     box-shadow: 1px 0 5px hwb(0 73% 25%);
   }
 
-  .user-img{
+  .user-img {
     width: 130px;
   }
 
-  .box-7{
+  .box-7 {
     display: grid;
     padding: 30px;
     gap: 15px;
     background-color: hsl(31, 66%, 93%);
   }
 
-  .post-img{
+  .post-img {
     width: 180px;
   }
 
-  .box-8{
+  .box-8 {
     display: grid;
     padding: 20px;
     gap: 15px;
     background-color: hsl(39, 100%, 71%);
   }
-  .message-img{
+  .message-img {
     width: 230px;
   }
-  .box-8 h3{
+  .box-8 h3 {
     width: 200px;
   }
 }
 
 /* desktop screen */
-@media (min-width: 641px){
-  .container{
-    display: none;
-  }
-  .container-1{
-  display: grid;
-  grid-template-columns: 1fr 2fr 1fr;
-  justify-items: center;
-  align-items: center;
-  height: 100vh; 
-  }
- 
-  .card{
-  border-radius: 10px;
-  margin: 20px;
+@media (min-width: 641px) {
+
+  h3 {
+  font-size: 1.3rem;
 }
 
-.card-78{
-  display: grid;
-  grid-template-rows: 2(1fr);
-}
-  .card-1{
+  .container {
+    display: none;
+  }
+  .container-1 {
+    display: flex;
+    /* grid-template-columns: 1fr 2fr 1fr; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    border-radius: 10px;
+    margin: 10px;
+  }
+
+  .card-78 {
+    display: grid;
+    grid-template-rows: 2 (1fr);
+  }
+
+  .card-1-23{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card-23{
+    display: flex;
+  }
+
+  .card-1234{
+    display: flex;
+  }
+
+  .card-56{
+    display: flex;
+  }
+
+
+  .card-123456{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card-1 {
     display: flex;
     flex-direction: column;
     text-align: center;
@@ -214,17 +240,18 @@ span{
     gap: 15px;
     justify-content: center;
     align-items: center;
-}
-
-  .card-1 h2{
-    width: 300px;
+    width: 380px;
   }
-  
-.star-image{
-  width: 200px;
-}
-  
-.card-2{
+
+  .card-1 h2 {
+    width: 80%;
+  }
+
+  .star-image {
+    width: 200px;
+  }
+
+  .card-2 {
     display: flex;
     flex-direction: column;
     padding: 20px;
@@ -232,97 +259,115 @@ span{
     justify-content: center;
     background-color: hsl(0, 0%, 100%);
     box-shadow: 1px 0 5px hwb(0 73% 25%);
+    width: 180px;
+    overflow: hidden;
+    height: 180px;
   }
 
-  .user-info-img{
+  .user-info-img {
     width: 250px;
   }
 
-  .card-3{
+  .card-3 {
     display: grid;
     padding-top: 20px;
     padding-left: 20px;
     padding-right: 20px;
     gap: 15px;
     background-color: hsl(39, 100%, 71%);
-  }
-
-  .calendar-img{
+    overflow: hidden;
     width: 180px;
+    height: 180px;
   }
 
-  .card-4{
+  .calendar-img {
+    width: 120px;
+  }
+
+  .card-4 {
     display: grid;
     padding: 20px;
     gap: 15px;
     background-color: hsl(254, 88%, 90%);
-    justify-items: center;
-    text-align: center;
-    
+    /* justify-items: center;
+    text-align: center; */
+    width: 200px;
+    overflow: hidden;
   }
-  
-  .calendar1-img{
+
+  .calendar1-img {
     width: 280px;
+    height: 200px;
     display: block;
   }
 
-  .card-4 span{
-    width: 230px;
+  .card-4 p{
+    width: 150px;
   }
 
-  .card-5{
-    display: grid;
+  .card-4 span {
+    width: 140px;
+  }
+
+  .card-5 {
+    display: flex;
     padding: 20px;
-    gap: 15px;
+    gap: 10px;
     background-color: hsl(256, 67%, 59%);
     justify-items: center;
     align-items: center;
     text-align: center;
-    
-  }
-  
-  .growth-info-img{
-    width: 200px;
+    width: 400px;
+    height: 180px;
   }
 
-  .card-5 h3{
+  .growth-info-img {
+    width: 150px;
+  }
+
+  .card-5 h3 {
     color: #fff;
     width: 180px;
   }
 
-  .card-6{
+  .card-6 {
     display: grid;
     padding: 20px;
     gap: 15px;
     background-color: hsl(0, 0%, 100%);
     box-shadow: 1px 0 5px hwb(0 73% 25%);
+    width: 180px;
+    height: 180px;
   }
 
-  .user-img{
+  .user-img {
     width: 130px;
   }
 
-  .card-7{
+  .card-7 {
     display: grid;
     padding: 30px;
-    gap: 15px;
+    gap: 30px;
     background-color: hsl(31, 66%, 93%);
-  }
-
-  .post-img{
+    height: 300px;
     width: 180px;
   }
 
-  .card-8{
+  .post-img {
+    width: 120px;
+  }
+
+  .card-8 {
     display: grid;
     padding: 20px;
     gap: 15px;
     background-color: hsl(39, 100%, 71%);
+    width: 180px;
   }
-  .message-img{
-    width: 230px;
+  .message-img {
+    width: 150px;
   }
-  .card-8 h3{
-    width: 200px;
+  .card-8 h3 {
+    width: 110px;
   }
 }
