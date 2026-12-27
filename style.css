@@ -43,7 +43,7 @@ span {
     /* align-items: center; */
     gap: 20px;
     padding: 20px;
-    width: 350px;
+    /*width: 350px;*/
   }
 
 
@@ -57,7 +57,7 @@ span {
 
   .box {
     border-radius: 10px;
-    width: 80%;
+    width: 100%;
   }
 
   .box-1 {
